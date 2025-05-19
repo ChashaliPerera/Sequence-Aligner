@@ -1,2 +1,2 @@
 # Sequence-Aligner
-This Python-based bioinformatics tool provides core functionalities for analyzing and aligning biological sequences 
+This Python-based bioinformatics tool provides core functionalities for analyzing and aligning biological sequences (DNA, RNA, and proteins). It supports multiple sequence types and includes the following key features like determining sequence type, aligning sequences and coming into conclusions, generating dot plots , carrying out automated blast searches and analyzing blast results and analyzing and determining properties of protein and nucleotide sequences and retrieving sequences from genbank
