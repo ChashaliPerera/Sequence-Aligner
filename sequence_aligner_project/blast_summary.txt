@@ -1,0 +1,9 @@
+Query ID, Top Hit Description, E-value, Bit Score, Identity (%)
+================================================================================
+
+Query ID: No definition line
+Top Hit Description: Homo sapiens insulin isoform UA (INS) mRNA, complete cds, alternatively spliced
+E-value: 0.00e+00
+Bit Score: 839.9
+Identity (%): 100.00
+
